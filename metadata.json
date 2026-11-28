@@ -1,0 +1,6 @@
+{
+  "name": "Sổ theo dõi ban hành văn bản – Trường TH&THCS Ba Vì",
+  "description": "Hệ thống quản lý, cấp số tự động, tra cứu, in sổ và sao lưu văn bản hành chính trên Google Sheets và Google Drive cho Trường TH&THCS Ba Vì.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

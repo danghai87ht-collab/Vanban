@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "ConnectionHealth": {
+      "title": "ConnectionHealth",
+      "description": "Minimal read-only health check document used to verify Firebase client SDK connectivity.",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "maxLength": 32,
+          "description": "Health indicator string."
+        }
+      },
+      "required": ["status"]
+    }
+  },
+  "firestore": {
+    "/test/connection": {
+      "schema": {
+        "$ref": "#/entities/ConnectionHealth"
+      },
+      "description": "Publicly readable signed-in connectivity probe document; writes denied from client."
+    }
+  }
+}
